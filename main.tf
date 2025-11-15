@@ -25,12 +25,11 @@ data "aws_ami" "ubuntu" {
   owners = ["099720109477"] # Canonical
 }
 
-
 resource "aws_instance" "app_server" {
   ami           = "ami-0f5fcdfbd140e4ab7"
   instance_type = "t3.micro"
   key_name      = "iac-ohio"
   tags = {
-    Name = "teste-aws2"
+    Name = "terraform-ansible-python"
   }
 }
